@@ -491,3 +491,64 @@ ul {
         margin: 0 auto 1rem;
     }
 }
+
+.semester-events {
+margin-top: 1rem;
+border: 1px solid #e5e7eb;
+border-radius: 8px;
+background: #ffffff;
+}
+
+.semester-events summary {
+    padding: 1rem 1.25rem;
+    color: #002856;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.semester-events summary::marker {
+    color: #0091B3;
+}
+
+.semester-events[open] summary {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.semester-events-content {
+    padding: 0 1.25rem 1.25rem;
+}
+
+.event {
+    margin-top: 1.25rem;
+}
+
+.event h4 {
+    margin-bottom: 0.4rem;
+}
+
+.event p {
+    margin-bottom: 0.75rem;
+    font-style: italic;
+    color: #5B5B5B;
+}
+
+.event img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 1rem 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.event-images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.event-images img {
+    flex: 1 1 250px;
+}
